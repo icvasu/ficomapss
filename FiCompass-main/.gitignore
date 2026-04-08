@@ -1,0 +1,6 @@
+./backend_main/.env.sample
+./backend_main/service-account.json
+./fi-mcp-dev-master
+./stock_market_data/.env
+./stock_market_data/service-account.json
+./stock_market_data/.env.sample
